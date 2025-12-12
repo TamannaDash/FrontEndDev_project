@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "@fontsource/playfair-display/400-italic.css";
+@import "@fontsource/playfair-display/600-italic.css";
+@import "@fontsource/playfair-display/700-italic.css";
+
+:root {
+  --background: #F0F9FF;
+  --foreground: #0F172A;
+  --quiz-bg-start: #D5E9F7;
+  /* Very light blue */
+  --quiz-bg-end: #7DD3FC;
+  /* Light cyan */
+  --card: #FFFFFF;
+  --card-border: #A5D6F0;
+  /* Light blue border, NOT purple */
+  --accent-cyan: #BAE6FD;
+  --question-bg: #E0F2FE;
+  /* Very light cyan */
+  --title-color: #0E7490;
+  --text-dark: #1F2937;
+  --text-gray: #374151;
+  --option-bg: #F3F4F6;
+  --pink-accent: #EC4899;
+  --progress-active: #1F2937;
+  --progress-inactive: #D1D5DB;
+  --nav-button-bg: #BAE6FD;
+  /* Cyan for navigation */
+}
+
+body {
+  background: linear-gradient(180deg, var(--quiz-bg-start) 0%, var(--quiz-bg-end) 100%);
+  color: var(--foreground);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.quiz-title {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--title-color);
+}
